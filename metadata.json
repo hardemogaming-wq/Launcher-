@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Glass",
+  "description": "An iOS 26 Liquid Glass custom Android home launcher with adaptive glass widgets, smart app library, and theme customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
